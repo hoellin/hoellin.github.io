@@ -1,0 +1,13 @@
+# The CV's drawings and the profile photo: robots.txt keeps images out of search results. Not pages: the CV's say noindex, and must stay open to
+# crawlers to be obeyed.
+User-agent: *
+Disallow: /assets/cv/
+Disallow: /assets/img/prof_pic.jpg
+
+# Links shared on social networks still show the photo.
+User-agent: facebookexternalhit
+User-agent: LinkedInBot
+User-agent: Twitterbot
+Disallow: /assets/cv/
+
+Sitemap: https://hoellin.github.io/sitemap.xml
